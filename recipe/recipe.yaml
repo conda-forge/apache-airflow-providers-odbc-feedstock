@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-odbc
-  version: 4.13.1
+  version: "4.13.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_odbc-${{ version }}.tar.gz
-  sha256: 630c89235308146d8008fce57e3c70bb3cf35a44d6084d940fb5c12a69e70e7f
+  sha256: e25647ca2c22a79ab58ec3df2a32cf79afbe224c5d41876e7e5806f780557c40
 
 build:
   noarch: python
@@ -19,7 +19,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - flit-core ==4.1.0
+    - flit-core ==4.2.0
   run:
     - python >=${{ python_min }}
     - apache-airflow >=2.11.0
